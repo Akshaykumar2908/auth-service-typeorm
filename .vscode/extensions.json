@@ -1,0 +1,31 @@
+{
+    "recommendations": [
+        "ms-vscode-remote.remote-wsl",
+        "esbenp.prettier-vscode",
+        "usernamehw.errorlens",
+        "yoavbls.pretty-ts-errors",
+        "mhutchie.git-graph",
+        "donjayamanne.githistory",
+        "eamodio.gitlens",
+        "waderyan.gitblame",
+        "GitHub.vscode-pull-request-github",
+        "GitHub.vscode-github-actions",
+        "ms-azuretools.vscode-docker",
+        "formulahendry.docker-explorer",
+        "EditorConfig.EditorConfig",
+        "vscode-icons-team.vscode-icons",
+        "wix.vscode-import-cost",
+        "steoates.autoimport",
+        "christian-kohler.npm-intellisense",
+        "ChakrounAnas.turbo-console-log",
+        "zhuangtongfa.Material-theme",
+        "uloco.theme-bluloco-dark",
+        "arcticicestudio.nord-visual-studio-code",
+        "be5invis.vscode-custom-css",
+        "miguelsolorio.fluent-icons",
+        "humao.rest-client",
+        "enkia.tokyo-night",
+        "Continue.continue",
+        "kamikillerto.vscode-colorize"
+    ]
+}

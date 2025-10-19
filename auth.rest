@@ -1,0 +1,53 @@
+### Login User
+POST http://localhost:4000/api/auth/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "email": "akshaykumarace1@outlook.com",
+    "rememberMe": false,
+    "password": "password"
+}
+
+
+### Register User
+POST http://localhost:4000/api/auth/register HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "John Doe 1",
+    "email": "akshaykumarace1@outlook.com",
+    "username": "akshaykumarace1",
+    "password": "password"
+}
+
+### All User
+GET http://localhost:4000/api/users?populate=sessions,roles HTTP/1.1
+Content-Type: application/json
+
+### Single User
+GET http://localhost:4000/api/users/cede9aef-9f72-488d-8b39-786a2cddc380 HTTP/1.1
+Content-Type: application/json
+
+### Create User
+GET http://localhost:4000/api/users/create HTTP/1.1
+Content-Type: application/json
+
+
+### Get All Roles
+GET http://localhost:4000/api/roles?page=1&limit=10&search=role&status=active HTTP/1.1
+Content-Type: application/json
+
+### Create Role
+POST http://localhost:4000/api/roles/create HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "Guest",
+    "description": "Guest Role"
+}
+
+### Soft Delete Role
+DELETE http://localhost:4000/api/roles/soft-delete/c2536144-aa99-4bb8-8872-9b4221967ec7 HTTP/1.1
+
+### Restore Soft Deleted Role
+PATCH http://localhost:4000/api/roles/restore/c2536144-aa99-4bb8-8872-9b4221967ec7 HTTP/1.1
